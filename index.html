@@ -1,90 +1,292 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>隐私政策 - 《山地速降：真实赛道》 | Privacy Policy</title>
-    <style>
-        body {
-            font-family: "Microsoft Yahei", sans-serif;
-            max-width: 850px;
-            margin: 30px auto;
-            padding: 0 20px;
-            color: #333;
-            line-height: 1.75;
-        }
-        h1 {
-            text-align: center;
-            font-size: 26px;
-        }
-        .date {
-            text-align: center;
-            color: #666;
-            margin-bottom: 28px;
-        }
-        .lang-block {
-            margin-bottom: 40px;
-            padding-bottom: 20px;
-            border-bottom: 1px solid #eee;
-        }
-        .lang-block:last-child {
-            border-bottom: none;
-            margin-bottom: 0;
-        }
-        h2 {
-            font-size: 19px;
-            margin-top: 22px;
-        }
-        p {
-            margin: 9px 0;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>山地速降：真实赛道 — 隐私政策 | Mountain Downhill: Real Track — Privacy Policy</title>
+  <meta name="description" content="《山地速降：真实赛道》隐私政策 / Privacy Policy for Mountain Downhill: Real Track">
+  <style>
+    :root {
+      --bg: #f6f7f8;
+      --surface: #ffffff;
+      --text: #1f2733;
+      --muted: #5b6573;
+      --line: #e3e7ec;
+      --accent: #1f3b5c;
+      --accent-soft: #eef2f7;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+                   "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+
+    .doc {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 40px 44px 48px;
+      box-shadow: 0 2px 12px rgba(31, 59, 92, 0.04);
+    }
+
+    .brand {
+      font-size: 12px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin: 0 0 10px;
+    }
+
+    h1 {
+      font-size: 26px;
+      line-height: 1.4;
+      margin: 0 0 6px;
+      font-weight: 700;
+      color: #16202c;
+    }
+
+    .subtitle {
+      display: block;
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      font-size: 13px;
+      color: var(--muted);
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 24px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .toolbar button {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background .15s, color .15s, border-color .15s;
+    }
+
+    .toolbar button[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .lang-block + .lang-block {
+      margin-top: 48px;
+      padding-top: 40px;
+      border-top: 1px solid var(--line);
+    }
+
+    .lang-label {
+      font-size: 12px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 18px;
+    }
+
+    h2 {
+      font-size: 18px;
+      line-height: 1.5;
+      margin: 30px 0 10px;
+      font-weight: 650;
+      color: var(--accent);
+    }
+
+    h2:first-of-type { margin-top: 0; }
+
+    p { margin: 0 0 14px; }
+
+    ol {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    ol li { margin-bottom: 8px; }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      word-break: break-all;
+    }
+
+    .note {
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 20px;
+    }
+
+    body[data-lang="zh"] .lang-en,
+    body[data-lang="en"] .lang-zh { display: none; }
+
+    @media (max-width: 600px) {
+      .page { padding: 12px 10px 40px; }
+      .doc { padding: 24px 20px 30px; border-radius: 8px; }
+      h1 { font-size: 22px; }
+      .subtitle { font-size: 14px; }
+      h2 { font-size: 17px; }
+      body { font-size: 14.5px; }
+    }
+  </style>
 </head>
-<body>
-    <h1>隐私政策 / Privacy Policy</h1>
-    <div class="date">生效日期：2026 年 12 月 25 日 | Effective Date: December 25, 2026</div>
+<body data-lang="both">
+  <div class="page">
+    <main class="doc">
+      <p class="brand">Ldp · Legal Document</p>
+      <h1>
+        《山地速降：真实赛道》隐私政策
+        <span class="subtitle">Mountain Downhill: Real Track — Privacy Policy</span>
+      </h1>
+      <div class="meta">
+        <span>生效日期：2026 年 12 月 25 日</span>
+        <span>Effective Date: December 25, 2026</span>
+        <span>版本：V1.0</span>
+      </div>
 
-    <div class="lang-block">
-        <h2>中文</h2>
-        <p>《山地速降：真实赛道》由 Ldp 开发。我们十分重视您的隐私保护。</p>
+      <div class="toolbar" role="group" aria-label="语言版本 / Language">
+        <button type="button" data-switch="both" aria-pressed="true">中英双语 / Both</button>
+        <button type="button" data-switch="zh" aria-pressed="false">中文</button>
+        <button type="button" data-switch="en" aria-pressed="false">English</button>
+      </div>
 
-        <h2>一、信息收集说明</h2>
-        <p>本游戏为纯单机离线游戏，不联网、不收集、不上传、不共享任何个人信息。</p>
-        <p>游戏无账号系统、无广告、无第三方 SDK、无数据分析、无追踪功能。不会读取通讯录、相册、位置、麦克风、摄像头等隐私权限。</p>
+      <!-- 中文版本 -->
+      <section class="lang-block lang-zh" lang="zh-CN">
+        <p class="lang-label">中文</p>
 
-        <h2>二、本地存档</h2>
-        <p>游戏进度、设置仅保存在您设备本地，不会发送到外部服务器。卸载游戏或清除应用数据时，本地存档将被清除。</p>
+        <p>Ldp（以下简称「我们」）作为《山地速降：真实赛道》（以下简称「本游戏」）的开发者与运营者，严格遵守《中华人民共和国个人信息保护法》等相关法律法规，尊重并保护用户的合法权益与个人隐私。本政策适用于您下载、安装及使用本游戏的全部场景，现就本游戏的个人信息处理规则向您说明如下。</p>
 
-        <h2>三、未成年人</h2>
-        <p>本游戏不会主动收集任何未成年人个人信息。</p>
+        <h2>一、适用范围与主体信息</h2>
+        <p>本政策适用于由 Ldp 开发的《山地速降：真实赛道》单机离线版本及其后续经本政策涵盖的功能更新。本政策仅针对本游戏本身，不适用于任何第三方网站、平台或服务。</p>
 
-        <h2>四、政策更新</h2>
-        <p>如果后续本游戏功能发生变动，我们会更新这份隐私政策页面，以页面最新版本为准。</p>
+        <h2>二、个人信息收集与使用</h2>
+        <p>本游戏为纯单机离线游戏，运行期间不连接互联网，不收集、不记录、不上传、不共享任何个人信息。具体而言，本游戏：</p>
+        <ol>
+          <li>不设置账号注册与登录系统，不要求您提供姓名、联系方式、身份信息或其他个人资料；</li>
+          <li>不含任何第三方广告、第三方软件开发工具包（SDK）、数据分析或用户行为追踪功能；</li>
+          <li>不申请亦不访问通讯录、相册、地理位置、麦克风、摄像头等设备权限或其他敏感个人信息。</li>
+        </ol>
+        <p>鉴于本游戏不收集任何个人信息，故不涉及个人信息的存储、使用、加工、传输、提供、公开或删除等处理活动。</p>
 
-        <h2>五、联系我们</h2>
-        <p>如您对本隐私政策有疑问，可以发送邮件至：3059008392@qq.com</p>
-    </div>
+        <h2>三、本地数据说明</h2>
+        <p>本游戏进度、参数设置等数据仅以本地存档形式保存在您的设备本地，不会上传或同步至任何外部服务器。您卸载本游戏或清除应用数据时，上述本地存档将被一并删除且无法恢复，请您在操作前自行确认。</p>
 
-    <div class="lang-block">
-        <h2>English</h2>
-        <p><i>Mountain Downhill: Real Track</i> is developed by Ldp. We take your privacy seriously.</p>
+        <h2>四、未成年人保护</h2>
+        <p>本游戏不主动收集任何未成年人个人信息，亦不面向未成年人提供需要提交个人信息的服务。如您为未成年人的监护人并对本政策有任何疑问，可通过下方联系方式与我们沟通。</p>
 
-        <h2>1. Information Collection</h2>
-        <p>This game is a fully offline single-player game. It does not connect to the internet, collect, upload, or share any personal information.</p>
-        <p>There is no account system, no advertisements, no third-party SDKs, no data analytics or tracking features. The game will not access your contacts, photos, location, microphone, camera or other private permissions.</p>
+        <h2>五、政策更新</h2>
+        <p>如本游戏功能、运行方式或数据处理规则发生变更，我们将适时修订本政策并在本页面发布最新版本。本政策以页面所载最新生效版本为准，更新后的政策自发布之日起生效。</p>
 
-        <h2>2. Local Save Data</h2>
-        <p>Game progress and settings are stored only locally on your device and will not be sent to any external server. Your local save files will be deleted if you uninstall the game or clear the app data.</p>
+        <h2>六、语言版本</h2>
+        <p>本政策以中文与英文双语发布，两种文本在内容上保持一致；如存在表述差异，以中文版本为准。</p>
 
-        <h2>3. Minors</h2>
-        <p>This game does not actively collect any personal information from minors.</p>
+        <h2>七、联系我们</h2>
+        <p>如您对本政策有任何疑问、意见或建议，可通过以下电子邮箱与我们联系：<a href="mailto:3059008392@qq.com">3059008392@qq.com</a></p>
+      </section>
 
-        <h2>4. Policy Updates</h2>
-        <p>If the game’s functions are modified in the future, this privacy policy will be updated. The latest version posted on this page shall prevail.</p>
+      <!-- English Version -->
+      <section class="lang-block lang-en" lang="en">
+        <p class="lang-label">English</p>
 
-        <h2>5. Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy, please send an email to: 3059008392@qq.com</p>
-    </div>
+        <p>Ldp ("we", "us"), as the developer and operator of <em>Mountain Downhill: Real Track</em> (the "Game"), complies with applicable personal information protection laws and regulations and respectfully safeguards your privacy. This Policy applies to all scenarios in which you download, install, and use the Game, and sets out our practices regarding personal information.</p>
 
+        <h2>1. Scope and Controller</h2>
+        <p>This Policy applies to the offline single-player version of <em>Mountain Downhill: Real Track</em> developed by Ldp and to subsequent functional updates covered by this Policy. It applies solely to the Game and not to any third-party websites, platforms, or services.</p>
+
+        <h2>2. Collection and Use of Personal Information</h2>
+        <p>The Game is a fully offline single-player title. It does not connect to the internet and does not collect, record, upload, or share any personal information. In particular, the Game:</p>
+        <ol>
+          <li>Does not provide account registration or login, and does not require your name, contact details, identification information, or any other personal data;</li>
+          <li>Contains no third-party advertisements, third-party software development kits (SDKs), data analytics, or user tracking features;</li>
+          <li>Does not request or access permissions for contacts, photos, location, microphone, camera, or other sensitive device permissions.</li>
+        </ol>
+        <p>Because the Game does not collect any personal information, no processing activities—including storage, use, processing, transmission, provision, disclosure, or deletion of personal information—take place.</p>
+
+        <h2>3. Local Data</h2>
+        <p>Game progress and settings are stored solely as local save files on your device and are never uploaded or synchronized to any external server. Uninstalling the Game or clearing its app data will permanently delete such local save files; please verify before taking such action.</p>
+
+        <h2>4. Minors</h2>
+        <p>The Game does not actively collect any personal information from minors and does not offer services requiring minors to submit personal information. If you are a guardian of a minor and have questions about this Policy, please contact us using the details below.</p>
+
+        <h2>5. Updates to This Policy</h2>
+        <p>If the Game's features, operation, or data handling practices change, we may revise this Policy and publish the latest version on this page. The most recent version posted here shall prevail and take effect upon publication.</p>
+
+        <h2>6. Language</h2>
+        <p>This Policy is published in both Chinese and English. In the event of any discrepancy between the two versions, the Chinese version shall prevail.</p>
+
+        <h2>7. Contact Us</h2>
+        <p>For any questions, comments, or suggestions regarding this Policy, please contact us at: <a href="mailto:3059008392@qq.com">3059008392@qq.com</a></p>
+      </section>
+
+      <p class="note">本页面所载内容为《山地速降：真实赛道》现行有效的隐私政策，如有更新将以页面最新版本为准。 / This page sets out the currently effective Privacy Policy for <em>Mountain Downhill: Real Track</em>; any updates shall be reflected in the latest version posted here.</p>
+
+      <footer>
+        <span>© 2026 Ldp. All rights reserved.</span>
+        <span>开发者与运营者 / Developer &amp; Operator: Ldp</span>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    var buttons = document.querySelectorAll('[data-switch]');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = btn.getAttribute('data-switch');
+        document.body.setAttribute('data-lang', target);
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
+      });
+    });
+  </script>
 </body>
 </html>
